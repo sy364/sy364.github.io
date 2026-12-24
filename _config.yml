@@ -1,0 +1,22 @@
+# 블로그 기본 정보: 여기만 고치면 사이트 전체에 반영됩니다.
+title: sy364 블로그
+description: 공부하고 만들면서 배운 것을 기록합니다.
+author: sy364
+url: https://sy364.github.io
+baseurl: ""
+lang: ko
+github_username: sy364
+
+timezone: Asia/Seoul
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

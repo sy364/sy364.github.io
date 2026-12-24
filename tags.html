@@ -1,0 +1,14 @@
+---
+layout: default
+title: 태그
+permalink: /tags/
+---
+<h1>태그</h1>
+{% assign tags = site.tags | sort %}
+{% for tag in tags %}
+<section class="tag-group" id="{{ tag[0] | slugify }}">
+  <h2>#{{ tag[0] }}</h2>
+  {% assign tagged = tag[1] %}
+  {% include post-list.html posts=tagged %}
+</section>
+{% endfor %}
