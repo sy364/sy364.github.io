@@ -25,6 +25,7 @@ tags: [태그1, 태그2]
 | 블로그 이름, 설명 | `_config.yml` |
 | 소개 | `about.md` |
 | 색, 글꼴 | `assets/css/style.css` |
+| 마스코트 몽실이 | `assets/images/mongsil.svg` |
 | 이미지 | `assets/images/` |
 
 ## 로컬에서 미리보기
