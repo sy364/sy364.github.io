@@ -23,9 +23,15 @@ tags: [태그1, 태그2]
 | 바꿀 것 | 파일 |
 |---|---|
 | 블로그 이름, 설명 | `_config.yml` |
+| 프로필(이름, 한 줄 소개, 사진) | `_config.yml`의 `profile` |
 | 소개 | `about.md` |
 | 색, 글꼴 | `assets/css/style.css` |
 | 이미지 | `assets/images/` |
+
+## 댓글
+
+[utterances](https://utteranc.es)를 씁니다. 댓글은 이 저장소의 Issues에 저장되며, [앱](https://github.com/apps/utterances)이 저장소에 설치되어 있어야 합니다.
+특정 글에서만 끄려면 글 정보에 `comments: false`를 추가하세요.
 
 ## 로컬에서 미리보기
 

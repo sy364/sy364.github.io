@@ -7,6 +7,18 @@ baseurl: ""
 lang: ko
 github_username: sy364
 
+# 첫 화면 프로필
+profile:
+  name: sy364
+  bio: 공부하고 만들면서 배운 것을 기록합니다.
+  # GitHub 프로필 사진. 다른 사진을 쓰려면 /assets/images/profile.jpg 처럼 바꾸세요.
+  photo: https://github.com/sy364.png?size=200
+
+# 댓글(utterances): 댓글은 이 저장소의 Issues에 저장됩니다.
+comments:
+  enabled: true
+  repo: sy364/sy364.github.io
+
 timezone: Asia/Seoul
 permalink: /posts/:title/
 

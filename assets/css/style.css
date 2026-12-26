@@ -35,7 +35,11 @@ h1 { font-size: 1.875rem; margin: 0 0 1.5rem; }
 }
 .site-footer a { color: var(--muted); }
 
-.intro { margin: 0 0 1.5rem; color: var(--muted); }
+.profile { display: flex; align-items: center; gap: 1.25rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.profile img { flex: none; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; background: var(--soft); }
+.profile p { margin: 0; color: var(--muted); line-height: 1.65; }
+.profile .name { font-size: 1.25rem; font-weight: 700; color: var(--text); }
+.profile .links { display: flex; gap: 1rem; margin-top: .25rem; font-size: .9375rem; }
 .post-list { list-style: none; margin: 0; padding: 0; }
 .post-list li { padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
 .post-list a { font-size: 1.25rem; font-weight: 700; line-height: 1.5; color: var(--text); text-decoration: none; }
@@ -73,7 +77,13 @@ pre { margin: 1.5rem 0; padding: 1rem 1.2rem; overflow-x: auto; background: var(
 .pager span { display: block; color: var(--muted); font-size: .875rem; }
 .pager .next { grid-column: 2; text-align: right; }
 
+.comments { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.comments h2 { font-size: 1.25rem; margin: 0; }
+.comments .utterances { max-width: none; }
+
 @media (max-width: 32rem) {
+  .profile { gap: 1rem; }
+  .profile img { width: 72px; height: 72px; }
   .site-header { margin-bottom: 1.5rem; }
   h1 { font-size: 1.5rem; }
 }

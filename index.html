@@ -2,7 +2,14 @@
 layout: default
 ---
 <h1 class="sr-only">{{ site.title }}</h1>
-<p class="intro">{{ site.description }}</p>
+<section class="profile" aria-label="프로필">
+  <img src="{{ site.profile.photo | relative_url }}" alt="{{ site.profile.name }} 프로필 사진" width="88" height="88" onerror="this.remove()">
+  <div>
+    <p class="name">{{ site.profile.name }}</p>
+    <p>{{ site.profile.bio }}</p>
+    <p class="links"><a href="https://github.com/{{ site.github_username }}">GitHub</a> <a href="{{ '/about/' | relative_url }}">소개</a></p>
+  </div>
+</section>
 {% if site.posts.size > 0 %}
 {% include post-list.html posts=site.posts summary=true %}
 {% else %}

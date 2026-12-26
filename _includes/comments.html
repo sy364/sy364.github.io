@@ -1,0 +1,12 @@
+{% if site.comments.enabled and page.comments != false %}
+<section class="comments" aria-labelledby="comments-title">
+  <h2 id="comments-title">댓글</h2>
+  <script src="https://utteranc.es/client.js"
+          repo="{{ site.comments.repo }}"
+          issue-term="pathname"
+          theme="github-light"
+          crossorigin="anonymous"
+          async></script>
+  <noscript>댓글을 보려면 JavaScript를 켜 주세요.</noscript>
+</section>
+{% endif %}
