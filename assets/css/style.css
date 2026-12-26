@@ -93,10 +93,7 @@ h1, h2, h3, .site-title, .site-header nav, .post-list a { font-family: Jua, "Pre
 .site-header nav { gap: .25rem; font-size: 1.125rem; }
 .site-header nav a { padding: .2rem .85rem; border-radius: 99px; }
 .site-header nav a[aria-current] { background: var(--check); }
-.hero { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem; }
-.hero h1 { font-size: 2.125rem; margin: 0 0 .5rem; }
-.hero p { margin: 0; color: var(--muted); }
-.hero img { flex: none; width: 220px; height: auto; }
+.hero { font-size: 2.125rem; margin: 2.5rem 0 2rem; }
 .card, .post-list { background: var(--card); border-radius: 24px; }
 .card { padding: 2.25rem; }
 .post-list { padding: .5rem 1.75rem; }
@@ -108,9 +105,7 @@ h1, h2, h3, .site-title, .site-header nav, .post-list a { font-family: Jua, "Pre
   .site-title { font-size: 1.1875rem; }
   .site-header nav { font-size: 1.0625rem; }
   .site-header nav a { padding: .2rem .6rem; }
-  .hero { flex-direction: column-reverse; text-align: center; gap: .75rem; }
-  .hero h1 { font-size: 1.625rem; }
-  .hero img { width: 180px; }
+  .hero { font-size: 1.625rem; margin: 1.5rem 0; }
   .card { padding: 1.5rem 1.25rem; border-radius: 18px; }
   .post-list { padding: .25rem 1.25rem; }
 }

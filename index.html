@@ -1,13 +1,7 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <div>
-    <h1>{{ site.description }}</h1>
-    <p>이 블로그를 지키는 구름 아기양 몽실이예요.</p>
-  </div>
-  <img src="{{ '/assets/images/mongsil.svg' | relative_url }}" alt="딸기를 얹은 구름 아기양 몽실이" width="240" height="230">
-</section>
+<h1 class="hero">{{ site.description }}</h1>
 {% if site.posts.size > 0 %}
 {% include post-list.html posts=site.posts summary=true %}
 {% else %}
