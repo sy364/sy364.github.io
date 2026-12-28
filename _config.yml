@@ -11,8 +11,8 @@ github_username: sy364
 profile:
   name: 김세윤 (SeYun Kim)
   bio: 동국대학교 컴퓨터·AI학부
-  # GitHub 프로필 사진. 다른 사진을 쓰려면 /assets/images/profile.jpg 처럼 바꾸세요.
-  photo: https://github.com/sy364.png?size=200
+  # 프로필 사진. 바꾸려면 assets/images에 사진을 넣고 경로를 적으세요.
+  photo: /assets/images/profile.png
 
 # 댓글(utterances): 댓글은 이 저장소의 Issues에 저장됩니다.
 comments:
