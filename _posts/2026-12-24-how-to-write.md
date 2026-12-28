@@ -2,6 +2,7 @@
 title: 이 블로그에 글 쓰는 법
 description: 파일 하나를 추가하면 글이 올라갑니다. 자주 쓰는 마크다운 문법도 함께 정리했습니다.
 tags: [블로그, 마크다운]
+published: false
 ---
 
 이 블로그는 GitHub Pages와 Jekyll로 만들었습니다. `_posts` 폴더에 마크다운 파일을 추가하면 글이 됩니다.

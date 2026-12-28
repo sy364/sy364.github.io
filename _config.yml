@@ -1,7 +1,7 @@
 # 블로그 기본 정보: 여기만 고치면 사이트 전체에 반영됩니다.
-title: sy364 블로그
+title: 김세윤 블로그
 description: 공부하고 만들면서 배운 것을 기록합니다.
-author: sy364
+author: 김세윤
 url: https://sy364.github.io
 baseurl: ""
 lang: ko
@@ -9,8 +9,8 @@ github_username: sy364
 
 # 첫 화면 프로필
 profile:
-  name: sy364
-  bio: 공부하고 만들면서 배운 것을 기록합니다.
+  name: 김세윤 (SeYun Kim)
+  bio: 동국대학교 컴퓨터·AI학부
   # GitHub 프로필 사진. 다른 사진을 쓰려면 /assets/images/profile.jpg 처럼 바꾸세요.
   photo: https://github.com/sy364.png?size=200
 
