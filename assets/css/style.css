@@ -77,11 +77,17 @@ pre { margin: 1.5rem 0; padding: 1rem 1.2rem; overflow-x: auto; background: var(
 .pager span { display: block; color: var(--muted); font-size: .875rem; }
 .pager .next { grid-column: 2; text-align: right; }
 
+.toc { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; margin: 0 0 2.5rem; padding: 0; }
+.toc span { color: var(--muted); font-size: .9375rem; }
+.note { margin: 0; color: var(--muted); }
+.empty { margin: .75rem 0 0; padding: 1rem 0; border-top: 1px solid var(--line); color: var(--muted); }
+
 .comments { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .comments h2 { font-size: 1.25rem; margin: 0; }
 .comments .utterances { max-width: none; }
 
 @media (max-width: 32rem) {
+  .site-header nav { gap: 1rem; }
   .profile { gap: 1rem; }
   .profile img { width: 72px; height: 72px; }
   .site-header { margin-bottom: 1.5rem; }

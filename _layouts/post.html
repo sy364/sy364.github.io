@@ -6,6 +6,8 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
     <p class="meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>
+      {% assign c = site.data.categories | where: "id", page.category | first %}
+      {% if c %}<a href="{{ '/categories/' | relative_url }}#{{ c.id }}">{{ c.name }}</a>{% endif %}
       {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a>{% endfor %}
     </p>
   </header>

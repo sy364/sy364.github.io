@@ -1,0 +1,16 @@
+# 카테고리 목록. 글 정보에 category: id 를 적으면 그 카테고리에 들어갑니다.
+- id: paper
+  name: 논문 리뷰
+  description: 읽은 논문을 내 말로 정리합니다.
+- id: study
+  name: 공부 정리
+  description: 운영체제와 시스템을 공부하며 이해한 것을 적습니다.
+- id: research
+  name: 실험·연구
+  description: 직접 해 본 실험의 방법과 결과를 기록합니다.
+- id: troubleshooting
+  name: 트러블슈팅
+  description: 막혔던 문제와 해결한 과정을 남깁니다.
+- id: journal
+  name: 연구 일지
+  description: 그동안 알게 된 것과 다음에 할 일을 짧게 씁니다.

@@ -1,0 +1,24 @@
+---
+layout: default
+title: 카테고리
+permalink: /categories/
+---
+<h1>카테고리</h1>
+<ul class="toc">
+  {% for c in site.data.categories %}
+  {% assign posts = site.posts | where: "category", c.id %}
+  <li><a href="#{{ c.id }}">{{ c.name }}</a> <span>{{ posts.size }}</span></li>
+  {% endfor %}
+</ul>
+{% for c in site.data.categories %}
+{% assign posts = site.posts | where: "category", c.id %}
+<section class="tag-group" id="{{ c.id }}">
+  <h2>{{ c.name }}</h2>
+  <p class="note">{{ c.description }}</p>
+  {% if posts.size > 0 %}
+  {% include post-list.html posts=posts %}
+  {% else %}
+  <p class="empty">아직 글이 없습니다.</p>
+  {% endif %}
+</section>
+{% endfor %}
